@@ -61,7 +61,7 @@ public class Main {
         //      0
         //      You provided 4 numbers. The sum of those numbers are : 12
 
- /*       Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
         int remainingNumbers = 20;
         int summe = 0;
 
@@ -114,39 +114,33 @@ public class Main {
         // You have exited the program (Exercise 02)
 
         Scanner scanner1 = new Scanner(System.in);
+        Random randomGenerator = new Random();
         String userInput = "";
 
-        while (true){
+        while (true) {
 
             System.out.println("What is currently making your life difficult or what do you like to do (type \"exit\" to quit)?");
             userInput = scanner1.nextLine();
 
-            if (userInput.equals("exit") for (int i = args.length - 1; i >= 0; i--) {
-                String arg = args[i];
-                
-            }){
+            if (userInput.equals("exit")) {
                 break;
             }
 
+            int randomNumber1 = randomGenerator.nextInt(1, 6);
 
-            Random randomGenerator = new Random();
-            int randomNumber1 = randomGenerator.nextInt(1,5);
-
-
-            String output = switch (randomNumber1){
-                case 1 ->"It can be good or bad!";
-                case 2 ->"Uff, that's a tough one!";
-                case 3 ->"I am sorry about that.";
-                case 4 ->"Please dont cry about that.";
-                case 5 ->"You have bad luck, but good luck with it.";
+            String output = switch (randomNumber1) {
+                case 1 -> "It can be good or bad!";
+                case 2 -> "Uff, that's a tough one!";
+                case 3 -> "I am sorry about that.";
+                case 4 -> "Please don't cry about that.";
+                case 5 -> "You have bad luck, but good luck with it.";
                 default -> "Something went wrong";
             };
 
             System.out.println(output);
-
-
-
         }
+
+
         System.out.println("You have exited the program (Exercise 02)");
 
 
@@ -282,8 +276,7 @@ public class Main {
             countingNumber++;
         }
 
-
-        */
+         */
 
         //if it hits nummber 5 it fails to contingNumber setting on 6 so it is still on 5 and this is endles
 
@@ -302,6 +295,7 @@ public class Main {
             }
         }
 
+
         //--------------------------------------------------------------------------------------------------------------
         System.out.println("Exercise 06");
         // 06.  Print squares with Conditions:
@@ -312,7 +306,7 @@ public class Main {
         //      Calculate and print the sum of all odd squares (should be 365)
 
 
-        int summe = 0;
+        int summe1 = 0;
 
         for (int anzahl = 0; anzahl <= 20; anzahl++){
             if (anzahl % 3 == 0){
@@ -320,10 +314,10 @@ public class Main {
             } else if (anzahl * anzahl > 200) {
                 break;
             }else{
-                summe = anzahl * anzahl + summe;
+                summe1 = anzahl * anzahl + summe1;
             }
         }
-        System.out.println(summe);
+        System.out.println(summe1);
 
 
         //--------------------------------------------------------------------------------------------------------------
@@ -338,7 +332,7 @@ public class Main {
 
         System.out.print("Prime numbers from 100 to 200: ");
         int primesCounter = 0;
-        int nonPrimesCounter = 0;
+        int noPrimesCounter = 0;
 
         for (int anzahl = 100; anzahl <= 200; anzahl++) {
 
@@ -353,7 +347,7 @@ public class Main {
             }
 
             if (!isPrime) {
-                nonPrimesCounter++;
+                noPrimesCounter++;
                 continue;
             }
 
@@ -361,8 +355,8 @@ public class Main {
             primesCounter++;
         }
 
-        System.out.println("\nTotal numbers: " + (primesCounter + nonPrimesCounter) + ".");
-        System.out.println("Number of non-prime numbers: " + nonPrimesCounter);
+        System.out.println("\nTotal numbers: " + (primesCounter + noPrimesCounter) + ".");
+        System.out.println("Number of non-prime numbers: " + noPrimesCounter);
         System.out.println("Number of prime numbers: " + primesCounter);
 
 
@@ -382,6 +376,12 @@ public class Main {
         int smallestDivisor = 1;
 
         // Your solution here
+        for (int i = 2; i <= number; i++) {
+            if (number % i == 0) {
+                smallestDivisor = i;
+                break;
+            }
+        }
 
         System.out.println("The smallest divisor of " + number + " is: " + smallestDivisor);
 
@@ -402,6 +402,17 @@ public class Main {
         int gcd = 1; // GCD for the above numbers would be 12.
 
         // Your solution here
+        int smaller = number1Ex9;
+        if (number2Ex9 < number1Ex9) {
+            smaller = number2Ex9;
+        }
+
+        for (int i = smaller; i >= 1; i--) {
+            if (number1Ex9 % i == 0 && number2Ex9 % i == 0) {
+                gcd = i;
+                break;
+            }
+        }
 
         System.out.println("The Greatest Common Divisor (GCD) of " + number1Ex9 + " and " + number2Ex9 + " is: " + gcd);
 
