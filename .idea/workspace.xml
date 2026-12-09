@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="15b4c42e-d5a5-46ea-ac51-682e6575b033" name="Changes" comment="" />
+    <list default="true" id="15b4c42e-d5a5-46ea-ac51-682e6575b033" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/EMVs1 - Java Grundlagen - 26-27 - Jona_Wyden/15_B/src/Temperatur.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/EMVs1 - Java Grundlagen - 26-27 - Jona_Wyden/15_B/TemperaturSimple.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/EMVs1 - Java Grundlagen - 26-27 - Jona_Wyden/15_B/TemperaturSimple.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/EMVs1 - Java Grundlagen - 26-27 - Jona_Wyden/15_B/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/EMVs1 - Java Grundlagen - 26-27 - Jona_Wyden/15_B/src/Main.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -14,6 +19,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="SimpleSourceFile" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -22,61 +28,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000000009" />
-      <entry key="MS500" value="1.0011711075331693" />
-      <entry key="S2" value="1.40903264156854" />
-      <entry key="S5" value="2.5549323119848077" />
-      <entry key="S10" value="3.5714780989779356" />
-      <entry key="S30" value="5.791866021916532" />
-      <entry key="S60" value="7.532230712710868" />
-      <entry key="M2" value="9.209244550475203" />
-      <entry key="M5" value="12.208079085218861" />
-      <entry key="M10" value="15.215128611851034" />
-      <entry key="M15" value="17.14168109928517" />
-      <entry key="M30" value="22.44721796168544" />
-      <entry key="H1" value="38.33212119192551" />
-      <entry key="H2" value="76.82458815589506" />
-      <entry key="H4" value="133.70559126157593" />
-      <entry key="D1" value="239.166823514435" />
-      <entry key="W1" value="266.983847667378" />
+      <entry key="MS100" value="2.3470515321508245E-16" />
+      <entry key="MS500" value="7.483934060572478E-4" />
+      <entry key="S2" value="0.1808919405006768" />
+      <entry key="S5" value="0.7343971158969792" />
+      <entry key="S10" value="1.388070573289289" />
+      <entry key="S30" value="2.8444678463779316" />
+      <entry key="S60" value="4.606546217106379" />
+      <entry key="M2" value="7.826170966449112" />
+      <entry key="M5" value="16.815293762039133" />
+      <entry key="M10" value="28.40859111864319" />
+      <entry key="M15" value="36.47519602391655" />
+      <entry key="M30" value="51.9225159832012" />
+      <entry key="H1" value="72.75755237445397" />
+      <entry key="H2" value="111.39736422636949" />
+      <entry key="H4" value="172.70554095469248" />
+      <entry key="D1" value="302.9009062706949" />
+      <entry key="W1" value="340.16696843595753" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="6.210196818472148E-158" />
-      <entry key="MS500" value="3.6192708680502476E-32" />
-      <entry key="S2" value="1.3978565042366227E-8" />
-      <entry key="S5" value="8.457921385563431E-4" />
-      <entry key="S10" value="0.03847877498562351" />
-      <entry key="S30" value="0.5958101835784566" />
-      <entry key="S60" value="1.3029390287045934" />
-      <entry key="M2" value="2.302269649257884" />
-      <entry key="M5" value="5.961858551512953" />
-      <entry key="M10" value="10.783873733742816" />
-      <entry key="M15" value="13.705154189636495" />
-      <entry key="M30" value="19.079173782575594" />
-      <entry key="H1" value="29.224348922346802" />
-      <entry key="H2" value="48.19366782266267" />
-      <entry key="H4" value="72.38733384915814" />
-      <entry key="D1" value="113.6120817706736" />
-      <entry key="W1" value="124.116589676706" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.000000000000245" />
+      <entry key="S5" value="1.0000154707224593" />
+      <entry key="S10" value="1.006681143872198" />
+      <entry key="S30" value="1.4342176062772658" />
+      <entry key="S60" value="2.5041564080603433" />
+      <entry key="M2" value="4.496413556579068" />
+      <entry key="M5" value="10.27839475805393" />
+      <entry key="M10" value="18.843010601569375" />
+      <entry key="M15" value="25.393877300571052" />
+      <entry key="M30" value="38.706207128574036" />
+      <entry key="H1" value="55.62294765944836" />
+      <entry key="H2" value="79.8213445124457" />
+      <entry key="H4" value="110.4721371638821" />
+      <entry key="D1" value="166.9632825490705" />
+      <entry key="W1" value="182.22811067381363" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8526348917679573" />
-      <entry key="MS500" value="0.9696607480262658" />
-      <entry key="S2" value="1.3672280982226082" />
-      <entry key="S5" value="2.491815371630461" />
-      <entry key="S10" value="3.553156118784981" />
-      <entry key="S30" value="6.333494750428641" />
-      <entry key="S60" value="8.788807057350114" />
-      <entry key="M2" value="11.477416530806106" />
-      <entry key="M5" value="18.145643084295003" />
-      <entry key="M10" value="25.98070796580338" />
-      <entry key="M15" value="30.832027214941103" />
-      <entry key="M30" value="41.5157844556624" />
-      <entry key="H1" value="67.54696282404898" />
-      <entry key="H2" value="125.00869121826803" />
-      <entry key="H4" value="206.08466665011707" />
-      <entry key="D1" value="352.7764632933434" />
-      <entry key="W1" value="391.10004840474903" />
+      <entry key="MS100" value="0.007976657232087635" />
+      <entry key="MS500" value="0.38122422254308985" />
+      <entry key="S2" value="0.9515681994936284" />
+      <entry key="S5" value="1.5303032495849986" />
+      <entry key="S10" value="2.1872567999497163" />
+      <entry key="S30" value="4.137192178667211" />
+      <entry key="S60" value="7.006607732740448" />
+      <entry key="M2" value="12.240913936071259" />
+      <entry key="M5" value="27.019141360000397" />
+      <entry key="M10" value="47.18243212800394" />
+      <entry key="M15" value="61.80744868756561" />
+      <entry key="M30" value="90.5837002322386" />
+      <entry key="H1" value="128.3501777696439" />
+      <entry key="H2" value="191.19789698275008" />
+      <entry key="H4" value="283.16326873646176" />
+      <entry key="D1" value="469.86043035485733" />
+      <entry key="W1" value="522.3944873947615" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -88,30 +94,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/JonaWyden/Dokumente/GitHub/EMVs1_Java_Grundlagen/EMVs1 - Java Grundlagen - 26-27 - Jona_Wyden/15_A/src/Main.java&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/JonaWyden/Dokumente/GitHub/EMVs1_Java_Grundlagen/EMVs1 - Java Grundlagen - 26-27 - Jona_Wyden/16_A/src/Main.java",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\JonaWyden\Dokumente\GitHub\EMVs1_Java_Grundlagen\EMVs1 - Java Grundlagen - 26-27 - Jona_Wyden\CrackTheCode" />
