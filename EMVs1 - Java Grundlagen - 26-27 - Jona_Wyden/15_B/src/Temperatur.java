@@ -1,11 +1,10 @@
 public class Temperatur {
 
     static double temperatureInC;
-    // warum nicht privet double
 
 
     public Temperatur(){
-        temperatureInC = 18.32;
+        temperatureInC = 18.32d;
     }
     public Temperatur(Double temperatureInC){
         this.temperatureInC = temperatureInC;
@@ -33,10 +32,11 @@ public class Temperatur {
     public static void  calculateCelsiusToKelvin(){
         double temperatureInKelvin = temperatureInC + 273.15;
         System.out.println(temperatureInKelvin + " Kelvin");
+
+
+    //Jony
+    String result = temperatureInC > 24 ? "It ist Hot." : "It is Cold.";
+    System.out.println(result);
     }
-
-
-
-
 
 }
